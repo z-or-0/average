@@ -1,0 +1,15 @@
+/Users/prasannaaadi/Desktop/web design/average/average/bin/Debug/net7.0/average
+/Users/prasannaaadi/Desktop/web design/average/average/bin/Debug/net7.0/average.deps.json
+/Users/prasannaaadi/Desktop/web design/average/average/bin/Debug/net7.0/average.runtimeconfig.json
+/Users/prasannaaadi/Desktop/web design/average/average/bin/Debug/net7.0/average.dll
+/Users/prasannaaadi/Desktop/web design/average/average/bin/Debug/net7.0/average.pdb
+/Users/prasannaaadi/Desktop/web design/average/average/obj/Debug/net7.0/average.csproj.AssemblyReference.cache
+/Users/prasannaaadi/Desktop/web design/average/average/obj/Debug/net7.0/average.GeneratedMSBuildEditorConfig.editorconfig
+/Users/prasannaaadi/Desktop/web design/average/average/obj/Debug/net7.0/average.AssemblyInfoInputs.cache
+/Users/prasannaaadi/Desktop/web design/average/average/obj/Debug/net7.0/average.AssemblyInfo.cs
+/Users/prasannaaadi/Desktop/web design/average/average/obj/Debug/net7.0/average.csproj.CoreCompileInputs.cache
+/Users/prasannaaadi/Desktop/web design/average/average/obj/Debug/net7.0/average.dll
+/Users/prasannaaadi/Desktop/web design/average/average/obj/Debug/net7.0/refint/average.dll
+/Users/prasannaaadi/Desktop/web design/average/average/obj/Debug/net7.0/average.pdb
+/Users/prasannaaadi/Desktop/web design/average/average/obj/Debug/net7.0/average.genruntimeconfig.cache
+/Users/prasannaaadi/Desktop/web design/average/average/obj/Debug/net7.0/ref/average.dll
